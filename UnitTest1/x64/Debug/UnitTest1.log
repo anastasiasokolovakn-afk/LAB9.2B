@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+C:\Users\asus\source\repos\LAB9.2B\LAB9.2B\LAB9.2B.cpp(96,9): warning C4101: 'grade': unreferenced local variable
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library C:\Users\asus\source\repos\LAB9.2B\x64\Debug\UnitTest1.lib and object C:\Users\asus\source\repos\LAB9.2B\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\asus\source\repos\LAB9.2B\x64\Debug\UnitTest1.dll
